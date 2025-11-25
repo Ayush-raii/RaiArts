@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Request a Design — RAI</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <div class="brand">RAI</div>
+
+            <nav class="main-nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="projects.html" class="nav-link">Projects</a>
+                <a href="products.html" class="nav-link">My Products</a>
+            </nav>
+
+            <div class="controls">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">🌙</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="wrap inner form-page">
+        <h1>Request a Custom Design/Buy Art.</h1>
+        <p>Fill the details below and I will contact you to confirm the order.</p>
+
+        <form id="design-form" class="design-form">
+
+            <div class="form-row">
+                <div class="form-col">
+                    <label>Your name</label>
+                    <input type="text" id="name" required />
+                </div>
+
+                <div class="form-col">
+                    <label>Email</label>
+                    <input type="email" id="email" required />
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-col">
+                    <label>Phone / WhatsApp</label>
+                    <input type="tel" id="phone" />
+                </div>
+
+                <div class="form-col">
+                    <label>Design Type</label>
+                    <select id="project-type">
+                <option value="poster">Poster</option>
+                <option value="logo">Logo</option>
+                <option value="social">Social Media Post</option>
+                <option value="art">Art / Sketch</option>
+                <option value="other">Other</option>
+            </select>
+                </div>
+            </div>
+
+            <label>Design details (or leave empty if buying sketch)</label>
+            <textarea id="details" rows="5"></textarea>
+
+            <label>Budget (optional)</label>
+            <input type="text" id="budget" />
+
+            <div class="form-actions">
+                <button class="design-btn primary" type="submit">Send Request</button>
+                <button class="design-btn ghost" type="reset">Reset</button>
+            </div>
+        </form>
+
+
+        <div id="form-success" class="hidden">
+            <h3>Thanks — your request is sent!</h3>
+            <p>I will contact you via the details you provided.</p>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">© <strong>RAI</strong> — Ayush.</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

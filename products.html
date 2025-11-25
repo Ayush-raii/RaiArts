@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>RAI — My Products</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <div class="brand">RAI</div>
+
+            <nav class="main-nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="projects.html" class="nav-link">Projects</a>
+                <a href="products.html" class="nav-link">My Products</a>
+            </nav>
+
+            <div class="controls">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">🌙</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="wrap inner products-page">
+        <h1>My Products</h1>
+        <p class="muted">Click a product for details. Contact me to complete purchases.</p>
+
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="WhatsApp Image 2025-11-25 at 6.41.39 PM.jpeg" alt="Poster Fest" />
+                <div class="product-body">
+                    <h3>Yakshagana</h3>
+                    <p class="price">₹800</p>
+                    <p class="small">Soft-copy & Framed Sketch</p><br>
+                    <p class="small">Dm to Buy</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="WhatsApp Image 2025-11-25 at 6.41.27 PM.jpeg" alt="Shiv upon Nandi" />
+                <div class="product-body">
+                    <h3>Shiv upon Nandi</h3>
+                    <p class="price">₹1,200</p>
+                    <p class="small">Sketch-with frame</p><br>
+                    <p class="small">Dm to Buy</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="WhatsApp Image 2025-11-25 at 6.41.46 PM.jpeg" alt="Krishna smiling" />
+                <div class="product-body">
+                    <h3>Krishna Smiling</h3>
+                    <p class="price">₹800</p>
+                    <p class="small">Soft-copy & Framed Sketch</p><br>
+                    <p class="small">Dm to Buy</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="WhatsApp Image 2025-11-25 at 6.41.49 PM.jpeg" alt="Yakshagana Half Face" />
+                <div class="product-body">
+                    <h3>Yakshagana Half Face</h3>
+                    <p class="price">₹800</p>
+                    <p class="small">Soft-copy & Framed Sketch</p><br>
+                    <p class="small">Dm to Buy</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="WhatsApp Image 2025-11-25 at 6.41.51 PM.jpeg" alt="Modi | Vajpai" />
+                <div class="product-body">
+                    <h3>Modi | Vajpai</h3>
+                    <p class="price">₹800</p>
+                    <p class="small">Soft-copy & Framed Sketch</p><br>
+                    <p class="small">Dm to Buy</p>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- SIMPLE BUY MODAL (A) -->
+        <div id="buyModal" class="modal">
+            <div class="modal-content">
+                <h2>Buy</h2>
+
+                <label>Product</label>
+                <input type="text" id="productName" readonly required/><br>
+
+                <label>Your name</label>
+                <input type="text" id="customerName" required><br>
+
+                <label>Contact:</label>
+                <input type="text" id="customerContact" required><br>
+
+                <div class="modal-btns">
+                    <button id="confirmBuy">Confirm</button>
+                    <button id="closeModal">Close</button>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">© <strong>RAI</strong> — Ayush.</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
